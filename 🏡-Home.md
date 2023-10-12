@@ -15,7 +15,8 @@
 
 ## 주간 스크럼  
 - [230921 1주차 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.09.21-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)   
-- [231005 3주차 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.05-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231005 3주차 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.05-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+- [231012 4주차 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.12-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 ## 중간 발표  
 
