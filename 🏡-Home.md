@@ -18,6 +18,7 @@
 - [231005 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.05-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)  
 - [231012 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.12-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [231019 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.19-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231026 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.26-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C)
 
 ## 중간 발표  
 - [231026 중간 발표](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.26-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C)
