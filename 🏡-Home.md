@@ -19,8 +19,16 @@
 - [231012 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.12-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [231019 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.19-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [231026 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.26-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C)
+- [231102 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.11.02-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231110 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.11.10-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231116 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.11.16-%EC%A3%BC%EA%B0%84%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231123 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.11.23-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231130 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.11.30-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [231214 스크럼](https://github.com/project-EveryOUR/everyOur-React/wiki/23.12.14-%EC%A3%BC%EA%B0%84-%EC%8A%A4%ED%81%AC%EB%9F%BC)  
+
 
 ## 중간 발표  
 - [231026 중간 발표](https://github.com/project-EveryOUR/everyOur-React/wiki/23.10.26-%EC%A4%91%EA%B0%84-%EB%B0%9C%ED%91%9C)
 
 ## 기말 발표  
+- [231221 기말 발표](https://github.com/project-EveryOUR/everyOur-React/wiki/23.12.21-%EA%B8%B0%EB%A7%90%EB%B0%9C%ED%91%9C)
